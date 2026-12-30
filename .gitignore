@@ -1,0 +1,7 @@
+.tmp/
+/target
+/.env
+*.sock
+*.lock
+!Cargo.lock
+AGENTS.md
